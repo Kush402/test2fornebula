@@ -1,0 +1,14 @@
+{
+  "name": "basic-fullstack-webb-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Basic full-stack web app with Express and vanilla frontend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

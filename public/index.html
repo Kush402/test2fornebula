@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulse Board</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="orb orb--one"></div>
+    <div class="orb orb--two"></div>
+
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Full-Stack Starter</p>
+        <h1>Pulse Board</h1>
+        <p class="lead">
+          Capture quick ideas, share them with your backend, and keep your momentum going.
+          This tiny app uses a Node.js API plus a sleek, vanilla frontend.
+        </p>
+        <div class="stats">
+          <div>
+            <span id="count" class="stat-value">0</span>
+            <span class="stat-label">active pulses</span>
+          </div>
+          <div>
+            <span class="stat-value">Express</span>
+            <span class="stat-label">API layer</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="panel">
+        <h2>Drop a pulse</h2>
+        <form id="item-form" class="pulse-form">
+          <input
+            id="item-input"
+            name="text"
+            type="text"
+            placeholder="Ship the onboarding flow..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Add</button>
+        </form>
+        <p id="form-hint" class="hint">Short, punchy notes work best.</p>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Recent pulses</h2>
+          <button id="refresh" class="ghost" type="button">Refresh</button>
+        </div>
+        <div id="items" class="items"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
